@@ -2,7 +2,7 @@
 
 Participant Guide — Build & Grow Your AI Workflow
 
-*A hands-on exercise every developer in the competency completes to strengthen and show how they work with AI. You'll get a feedback report and a personalized growth path — this is for development, not a graded test.*
+*A hands-on exercise every developer in the competency completes to strengthen and show how they work with AI. You'll get a feedback report and a personalized growth path — this is for development, not a graded test.
 
 # **Contents**
 
