@@ -1,0 +1,6 @@
+:root { font-family: Inter, system-ui, sans-serif; color: #172033; background: #f3f6fb; }
+body { margin: 0; } main { max-width: 960px; margin: 0 auto; padding: 2rem 1rem 4rem; }
+header { margin-bottom: 1rem; } h1 { margin-bottom: .2rem; } .panel { background: white; border-radius: .6rem; padding: 1.2rem; margin: 1rem 0; box-shadow: 0 1px 3px #17203322; }
+form, .toolbar { display: flex; flex-wrap: wrap; gap: .7rem; } input, textarea, select, button { font: inherit; padding: .55rem .7rem; border-radius: .35rem; border: 1px solid #c7d1e0; }
+textarea { min-height: 5rem; flex: 1 1 100%; } input { flex: 1; } button { color: white; background: #2257a7; border-color: #2257a7; cursor: pointer; }
+.ticket-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }.ticket { width: 100%; display: flex; justify-content: space-between; background: #edf3ff; color: #172033; text-align: left; }.ticket span { font-size: .85rem; } [role="alert"] { color: #a11; }
